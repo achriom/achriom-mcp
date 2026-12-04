@@ -43,7 +43,7 @@ Import once in Achriom, and your AI client can read all of it through this serve
 | Spotify, Apple Music | Spotify's data export, and your Apple Music library, which keeps syncing daily. |
 | IMDb, Netflix, TV Time | Ratings and watchlist, viewing history, or a TV Time export. |
 
-Then ask Claude or ChatGPT things like "what should I read next, given the films I rated five stars on Letterboxd?" or "which anime on my AniList did I drop, and why might that be?"
+Then ask Claude or ChatGPT things like "what should I read next, given the movies I rated five stars on Letterboxd?" or "which anime on my AniList did I drop, and why might that be?"
 
 ## Connect
 
