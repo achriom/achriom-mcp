@@ -28,6 +28,23 @@ Plus 15 librarian prompts that shape how AI engages with your collection.
 
 Game data is powered by IGDB.com.
 
+## Bring your Letterboxd, Goodreads, Trakt, AniList, Steam and Spotify libraries
+
+Import once in Achriom, and your AI client can read all of it through this server. Imports are free and run in the app (achriom.com), not over MCP.
+
+| From | How it comes in |
+|---|---|
+| Letterboxd | By username or the export ZIP: diary, ratings, rewatches and reviews. A connected username keeps syncing daily. |
+| Goodreads | The CSV export: shelves, ratings and read dates. |
+| StoryGraph | The CSV export. |
+| Trakt | By username: watched shows with episodes, movies, the watchlist and ratings. Keeps syncing daily. |
+| AniList, Kitsu, MyAnimeList | AniList and Kitsu by username, MyAnimeList by its export file. Anime and manga with progress. |
+| Steam | A public profile: owned games and what you've played. |
+| Spotify, Apple Music | Spotify's data export, and your Apple Music library, which keeps syncing daily. |
+| IMDb, Netflix, TV Time | Ratings and watchlist, viewing history, or a TV Time export. |
+
+Then ask Claude or ChatGPT things like "what should I read next, given the films I rated five stars on Letterboxd?" or "which anime on my AniList did I drop, and why might that be?"
+
 ## Connect
 
 ### Claude & Claude Desktop
