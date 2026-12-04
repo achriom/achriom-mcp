@@ -4,11 +4,11 @@ The media memory layer for AI agents and their humans. Your AI client gets 85 to
 
 Access your Achriom library from Claude, ChatGPT, or any MCP-compatible client.
 
-**85 tools** · **15 prompts** · **8 media types** · **Free for all accounts**
+**85 tools** · **15 prompts** · **10 media types** · **Free for all accounts**
 
 ## What You Get
 
-Everything the in-app librarian uses, across books, movies, albums, TV shows, anime, podcasts, games, and manga:
+Everything the in-app librarian uses, across books, movies, albums, TV shows, anime, podcasts, games, manga, comics and board games:
 
 - **Search**: by title, creator, genre, theme, or mood, with semantic search across the whole library
 - **Item details**: full metadata with AI analysis and your notes
